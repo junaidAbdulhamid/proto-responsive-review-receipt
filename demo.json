@@ -1,0 +1,15 @@
+{
+  "revision": "r7",
+  "required": [
+    {"state":"results","width":390},{"state":"results","width":1440},
+    {"state":"empty","width":390},{"state":"empty","width":1440},
+    {"state":"error","width":390},{"state":"error","width":1440}
+  ],
+  "captures": [
+    {"state":"results","width":390,"revision":"r7","capture":"results-mobile"},
+    {"state":"results","width":1440,"revision":"r7","capture":"results-desktop"},
+    {"state":"empty","width":1440,"revision":"r7","capture":"empty-desktop"},
+    {"state":"empty","width":390,"revision":"r6","capture":"empty-old-mobile"},
+    {"state":"error","width":1440,"revision":"r7","capture":"error-desktop"}
+  ]
+}
